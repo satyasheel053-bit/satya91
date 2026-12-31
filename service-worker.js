@@ -1,5 +1,5 @@
 /* SATYA 90 MINI VERSION 1.0 — Offline Service Worker */
-const CACHE_NAME = 'satya90-mini-v1-cache-1';
+const CACHE_NAME = 'satya90-mini-v2-cache-1';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
